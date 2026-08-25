@@ -1,0 +1,1388 @@
+/* ==========================================
+   RESPONSIVE CSS
+   Institute Management System
+========================================== */
+
+/* ===============================
+   Large Tablets
+================================ */
+
+@media (max-width:992px){
+
+    .nav-links{
+        gap:18px;
+    }
+
+    .logo-text h2{
+        font-size:20px;
+    }
+
+}
+
+
+/* ===============================
+   Mobile Navigation
+================================ */
+
+@media (max-width:768px){
+
+    .menu-toggle{
+        display:block;
+        font-size:28px;
+        z-index:1001;
+    }
+
+    .navbar{
+
+        position:absolute;
+        top:80px;
+        left:-100%;
+        width:100%;
+        background:var(--bg-color);
+        box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+        transition:.4s;
+
+    }
+
+    .navbar.active{
+        left:0;
+    }
+
+    .nav-links{
+
+        flex-direction:column;
+        align-items:center;
+        gap:25px;
+
+        padding:30px 0;
+
+    }
+
+    .nav-links li{
+        width:100%;
+        text-align:center;
+    }
+
+    .nav-links a{
+
+        display:block;
+        width:100%;
+
+        font-size:17px;
+
+    }
+
+}
+
+
+/* ===============================
+   Small Mobile
+================================ */
+
+@media (max-width:576px){
+
+    .header .container{
+
+        height:70px;
+
+    }
+
+    body{
+
+        padding-top:70px;
+
+    }
+
+    .navbar{
+
+        top:70px;
+
+    }
+
+    .logo img{
+
+        width:45px;
+        height:45px;
+
+    }
+
+    .logo-text h2{
+
+        font-size:18px;
+
+    }
+
+    .logo-text span{
+
+        font-size:11px;
+
+    }
+
+    #theme-toggle{
+
+        width:38px;
+        height:38px;
+        font-size:16px;
+
+    }
+
+    .menu-toggle{
+
+        font-size:24px;
+
+    }
+
+}
+
+/* ==========================================
+   HERO SECTION RESPONSIVE
+========================================== */
+
+/* ===============================
+   Tablets
+================================ */
+
+@media (max-width:992px){
+
+    .hero-container{
+
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:40px;
+
+    }
+
+    .hero-content{
+
+        order:1;
+
+    }
+
+    .hero-image{
+
+        order:2;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-content h1{
+
+        font-size:2.7rem;
+
+    }
+
+    .hero-image img{
+
+        max-width:420px;
+
+    }
+
+    .hero-stats{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/* ===============================
+   Mobile
+================================ */
+
+@media (max-width:768px){
+
+    .hero{
+
+        padding:60px 0 30px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .hero-content p{
+
+        font-size:15px;
+
+    }
+
+    .hero-badge{
+
+        font-size:13px;
+        padding:8px 18px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    .hero-buttons a{
+
+        width:220px;
+        text-align:center;
+
+    }
+
+    .hero-image img{
+
+        max-width:320px;
+
+    }
+
+    .hero-stats{
+
+        grid-template-columns:1fr;
+        gap:20px;
+
+    }
+
+}
+
+/* ===============================
+   Small Phones
+================================ */
+
+@media (max-width:480px){
+
+    .hero-content h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero-content p{
+
+        font-size:14px;
+
+    }
+
+    .hero-image img{
+
+        max-width:260px;
+
+    }
+
+    .hero-stats{
+
+        width:95%;
+
+    }
+
+}
+
+/* ==========================================
+   ABOUT PREVIEW RESPONSIVE
+========================================== */
+
+/* Tablet */
+@media (max-width:992px){
+
+    .about-container{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:40px;
+    }
+
+    .about-image{
+        order:1;
+    }
+
+    .about-content{
+        order:2;
+        align-items:center;
+    }
+
+    .about-image img{
+        max-width:420px;
+    }
+
+    .about-features{
+        width:100%;
+    }
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+    .about-preview{
+        padding:70px 0;
+    }
+
+    .about-image img{
+        max-width:320px;
+    }
+
+    .about-content p{
+        font-size:15px;
+    }
+
+    .about-features{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+
+    .feature-item{
+        justify-content:center;
+        text-align:center;
+    }
+
+    .about-content .btn{
+        width:220px;
+        text-align:center;
+    }
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+
+    .about-image img{
+        max-width:260px;
+    }
+
+    .section-tag{
+        font-size:13px;
+    }
+
+    .about-content p{
+        font-size:14px;
+    }
+
+}
+
+
+/* =====================================================
+   HOMEPAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width: 992px){
+
+    .section-title{
+        font-size:2rem;
+    }
+
+    .courses-grid,
+    .why-grid,
+    .facility-grid,
+    .placement-grid,
+    .testimonial-grid,
+    .news-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .internship-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .internship-content{
+        order:2;
+    }
+
+    .internship-image{
+        order:1;
+    }
+
+    .internship-list{
+        display:inline-block;
+        text-align:left;
+    }
+
+    .footer-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .courses-preview,
+    .why-us,
+    .facilities-home,
+    .placements-home,
+    .internships-home,
+    .testimonials,
+    .news-events,
+    .cta-section{
+        padding:70px 0;
+    }
+
+    .section-title{
+        font-size:1.8rem;
+    }
+
+    .section-heading{
+        margin-bottom:40px;
+    }
+
+    .courses-grid,
+    .why-grid,
+    .facility-grid,
+    .placement-grid,
+    .testimonial-grid,
+    .news-grid,
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+
+    .course-card,
+    .why-card,
+    .facility-card,
+    .placement-card,
+    .testimonial-card{
+        padding:28px;
+    }
+
+    .news-card img{
+        height:200px;
+    }
+
+    .internship-image img{
+        max-width:100%;
+    }
+
+    .cta-container h2{
+        font-size:2rem;
+    }
+
+    .cta-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .cta-buttons .btn,
+    .cta-buttons .btn-outline{
+        width:220px;
+        text-align:center;
+    }
+
+    .social-links{
+        justify-content:flex-start;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .section-title{
+        font-size:1.5rem;
+    }
+
+    .section-tag{
+        font-size:.8rem;
+        padding:6px 15px;
+    }
+
+    .course-card i,
+    .facility-card i,
+    .why-card i{
+        font-size:2.3rem;
+    }
+
+    .placement-card h2{
+        font-size:2rem;
+    }
+
+    .testimonial-card,
+    .course-card,
+    .facility-card,
+    .why-card,
+    .placement-card{
+        padding:22px;
+    }
+
+    .news-card img{
+        height:180px;
+    }
+
+    .cta-container h2{
+        font-size:1.6rem;
+    }
+
+    .cta-container p{
+        font-size:.95rem;
+    }
+
+    .footer{
+        text-align:center;
+    }
+
+    .social-links{
+        justify-content:center;
+    }
+}
+
+/* =====================================================
+   ABOUT PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .page-banner{
+        padding:90px 20px;
+    }
+
+    .page-banner h1{
+        font-size:2.5rem;
+    }
+
+    .about-page .about-container,
+    .principal-container{
+        grid-template-columns:1fr;
+        gap:45px;
+        text-align:center;
+    }
+
+    .about-page .about-image,
+    .principal-image{
+        order:1;
+    }
+
+    .about-page .about-content,
+    .principal-content{
+        order:2;
+    }
+
+    .about-page .about-image img,
+    .principal-image img{
+        max-width:420px;
+        margin:auto;
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .page-banner{
+        padding:75px 20px;
+    }
+
+    .page-banner h1{
+        font-size:2rem;
+    }
+
+    .page-banner p{
+        font-size:.95rem;
+    }
+
+    .about-page .about-container,
+    .principal-container{
+        gap:35px;
+    }
+
+    .vision-grid,
+    .achievement-grid{
+        grid-template-columns:1fr;
+    }
+
+    .vision-card,
+    .achievement-card{
+        padding:30px 22px;
+    }
+
+    .about-page .about-image img,
+    .principal-image img{
+        max-width:320px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .page-banner h1{
+        font-size:1.7rem;
+    }
+
+    .page-banner p{
+        font-size:.9rem;
+    }
+
+    .about-page .about-image img,
+    .principal-image img{
+        max-width:260px;
+    }
+
+    .vision-card i{
+        font-size:2.5rem;
+    }
+
+    .achievement-card h2{
+        font-size:2rem;
+    }
+
+}
+/* =====================================================
+   COURSES PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .eligibility-container{
+        grid-template-columns:1fr;
+    }
+
+    .highlight-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .courses-page .courses-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .courses-page .courses-grid,
+    .highlight-grid{
+        grid-template-columns:1fr;
+    }
+
+    .eligibility-card{
+        padding:30px 22px;
+    }
+
+    .eligibility-card i{
+        font-size:2.2rem;
+    }
+
+    .highlight-card{
+        padding:30px 20px;
+    }
+
+    .highlight-card h3{
+        font-size:1.8rem;
+    }
+
+    .course-list li{
+        font-size:.95rem;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .eligibility-card{
+        padding:25px 18px;
+    }
+
+    .eligibility-card h3{
+        font-size:1.2rem;
+    }
+
+    .highlight-card h3{
+        font-size:1.6rem;
+    }
+
+    .highlight-card p{
+        font-size:.9rem;
+    }
+
+}
+
+/* =====================================================
+   ADMISSIONS PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .process-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .dates-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .process-grid,
+    .dates-grid{
+        grid-template-columns:1fr;
+    }
+
+    .process-card,
+    .date-card{
+        padding:30px 22px;
+    }
+
+    .faq-item{
+        padding:22px;
+    }
+
+    .faq-item h3{
+        font-size:1.1rem;
+    }
+
+    .step-number{
+        width:38px;
+        height:38px;
+        font-size:.8rem;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .process-card i,
+    .date-card i{
+        font-size:2rem;
+    }
+
+    .process-card h3,
+    .date-card h3{
+        font-size:1.2rem;
+    }
+
+    .faq-item{
+        padding:20px 18px;
+    }
+
+    .faq-item h3{
+        font-size:1rem;
+    }
+
+    .faq-item p{
+        font-size:.9rem;
+    }
+
+}
+
+/* =====================================================
+   FACULTY PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .faculty-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .faculty-grid{
+        grid-template-columns:1fr;
+    }
+
+    .faculty-card img{
+        height:280px;
+    }
+
+    .faculty-content{
+        padding:22px;
+    }
+
+    .faculty-content h3{
+        font-size:1.25rem;
+    }
+
+    .faculty-content span{
+        font-size:.95rem;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .faculty-card img{
+        height:250px;
+    }
+
+    .faculty-content{
+        padding:20px 18px;
+    }
+
+    .faculty-content h3{
+        font-size:1.1rem;
+    }
+
+    .faculty-content p{
+        font-size:.9rem;
+        line-height:1.6;
+    }
+
+}
+
+/* =====================================================
+   FACILITIES PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .facilities-page .facility-grid,
+    .facility-services .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .facilities-page .facility-grid,
+    .facility-services .facility-grid,
+    .campus-highlights .highlight-grid{
+        grid-template-columns:1fr;
+    }
+
+    .facility-card{
+        padding:30px 22px;
+    }
+
+    .facility-card i{
+        font-size:2.4rem;
+    }
+
+    .facility-card h3{
+        font-size:1.2rem;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .facility-card{
+        padding:25px 18px;
+    }
+
+    .facility-card i{
+        font-size:2.1rem;
+    }
+
+    .facility-card h3{
+        font-size:1.1rem;
+    }
+
+    .facility-card p{
+        font-size:.9rem;
+        line-height:1.6;
+    }
+
+}
+/* =====================================================
+   PLACEMENTS & INTERNSHIPS RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .placements-page .placement-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .recruiters .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .internship-program .internship-container{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .internship-program .internship-image img{
+        max-width:420px;
+        margin:auto;
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .placements-page .placement-grid,
+    .recruiters .facility-grid,
+    .success-stories .testimonial-grid{
+        grid-template-columns:1fr;
+    }
+
+    .internship-program .internship-image img{
+        max-width:320px;
+    }
+
+    .internship-program .internship-list{
+        text-align:left;
+        display:inline-block;
+    }
+
+    .placement-card,
+    .testimonial-card{
+        padding:30px 22px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .internship-program .internship-image img{
+        max-width:260px;
+    }
+
+    .placement-card h2{
+        font-size:2rem;
+    }
+
+    .placement-card p,
+    .testimonial-card p{
+        font-size:.9rem;
+        line-height:1.6;
+    }
+
+}
+/* =====================================================
+   INTERNSHIPS PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .internships-page .internship-container{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .internship-domains .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .internship-process .process-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .internships-page .internship-image img{
+        max-width:420px;
+        margin:auto;
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .internship-domains .facility-grid,
+    .internship-process .process-grid,
+    .student-experiences .testimonial-grid{
+        grid-template-columns:1fr;
+    }
+
+    .internships-page .internship-image img{
+        max-width:320px;
+    }
+
+    .internships-page .internship-list{
+        text-align:left;
+        display:inline-block;
+    }
+
+    .process-card,
+    .testimonial-card{
+        padding:30px 22px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .internships-page .internship-image img{
+        max-width:260px;
+    }
+
+    .process-card h3{
+        font-size:1.1rem;
+    }
+
+    .process-card p,
+    .testimonial-card p{
+        font-size:.9rem;
+        line-height:1.6;
+    }
+
+}
+/* =====================================================
+   GALLERY PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-highlights .highlight-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .campus-life .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .gallery-grid,
+    .gallery-highlights .highlight-grid,
+    .campus-life .facility-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-card img{
+        height:230px;
+    }
+
+    .gallery-overlay h3{
+        font-size:1.15rem;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .gallery-card img{
+        height:200px;
+    }
+
+    .gallery-overlay h3{
+        font-size:1rem;
+    }
+
+}
+/* =====================================================
+   EVENTS PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .events-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .upcoming-events .highlight-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .student-achievements .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .events-grid,
+    .upcoming-events .highlight-grid,
+    .student-achievements .facility-grid{
+        grid-template-columns:1fr;
+    }
+
+    .event-card img{
+        height:220px;
+    }
+
+    .event-content{
+        padding:22px;
+    }
+
+    .event-content h3{
+        font-size:1.2rem;
+    }
+
+    .event-date{
+        font-size:.8rem;
+        padding:5px 12px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .event-card img{
+        height:190px;
+    }
+
+    .event-content{
+        padding:18px;
+    }
+
+    .event-content h3{
+        font-size:1.1rem;
+    }
+
+    .event-content p{
+        font-size:.9rem;
+        line-height:1.6;
+    }
+
+}
+/* =====================================================
+   CONTACT PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .contact-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+    }
+
+    .quick-info .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .contact-grid,
+    .quick-info .facility-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contact-card{
+        padding:30px 22px;
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+        padding:14px 16px;
+        font-size:.95rem;
+    }
+
+    .map-container iframe{
+        height:320px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .contact-card{
+        padding:25px 18px;
+    }
+
+    .contact-card i{
+        font-size:2.2rem;
+    }
+
+    .contact-card h3{
+        font-size:1.1rem;
+    }
+
+    .contact-card p{
+        font-size:.9rem;
+    }
+
+    .map-container iframe{
+        height:260px;
+    }
+
+}
+/* =====================================================
+   FAQ PAGE RESPONSIVE
+===================================================== */
+
+/* =========================
+   TABLET (992px)
+========================= */
+
+@media (max-width:992px){
+
+    .student-support .facility-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE (768px)
+========================= */
+
+@media (max-width:768px){
+
+    .student-support .facility-grid{
+        grid-template-columns:1fr;
+    }
+
+    .faq-item{
+        padding:22px;
+    }
+
+    .faq-item h3{
+        font-size:1.1rem;
+        align-items:flex-start;
+    }
+
+    .faq-item h3 i{
+        margin-top:3px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE (480px)
+========================= */
+
+@media (max-width:480px){
+
+    .faq-item{
+        padding:20px 18px;
+    }
+
+    .faq-item h3{
+        font-size:1rem;
+    }
+
+    .faq-item p{
+        font-size:.9rem;
+        line-height:1.6;
+    }
+
+}
